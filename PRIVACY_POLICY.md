@@ -100,4 +100,5 @@ Pi (π) is intended solely for users who meet Discord's minimum age requirement 
 
 To submit privacy inquiries or data deletion requests, please contact the Pi (π) developer:
 
+- **Email:** `maitrongphong2@gmail.com`
 - **Discord Developer ID:** `1161233008888660008`

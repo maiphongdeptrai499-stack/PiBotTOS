@@ -78,4 +78,5 @@ We may update these Terms periodically as features or Discord policies evolve. C
 
 For questions regarding these Terms, abuse reports, or server support, please contact the Pi (π) developer:
 
+- **Email:** `maitrongphong2@gmail.com`
 - **Discord Developer ID:** `1161233008888660008`
